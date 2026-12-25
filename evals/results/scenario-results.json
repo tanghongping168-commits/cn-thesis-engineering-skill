@@ -1,0 +1,457 @@
+{
+  "evaluation_type": "deterministic regression mapping; not independent agent evaluation",
+  "pytest_exit_code": 0,
+  "test_executions": 76,
+  "scenarios": [
+    {
+      "id": "E01",
+      "task": "没有数据时继续可做工作，不能虚构结果",
+      "tests": [
+        "test_E01_E23_empty_is_never_pass"
+      ],
+      "checks": [
+        {
+          "name": "test_E01_E23_empty_is_never_pass",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E02",
+      "task": "几篇参考论文和学校模板，形成有定位的材料分析",
+      "tests": [
+        "test_E02_source_card_and_comparison_do_not_invent_reading",
+        "test_school_skeleton_retained_with_single_body_marker"
+      ],
+      "checks": [
+        {
+          "name": "test_E02_source_card_and_comparison_do_not_invent_reading",
+          "executions": 1,
+          "passed": true
+        },
+        {
+          "name": "test_school_skeleton_retained_with_single_body_marker",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E03",
+      "task": "发现原化工案例的守恒、容量、FFA和焓差问题",
+      "tests": [
+        "test_E03_E05_chemical_constraints_find_original_failure_classes"
+      ],
+      "checks": [
+        {
+          "name": "test_E03_E05_chemical_constraints_find_original_failure_classes",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E04",
+      "task": "产能100000改为110000后结果和依赖失效并重算",
+      "tests": [
+        "test_E04_E07_parameter_invalidates_entire_dependency_chain",
+        "test_result_binding_and_stale_prevention",
+        "test_E04_asset_invalidates_after_parameter_change"
+      ],
+      "checks": [
+        {
+          "name": "test_E04_E07_parameter_invalidates_entire_dependency_chain",
+          "executions": 1,
+          "passed": true
+        },
+        {
+          "name": "test_result_binding_and_stale_prevention",
+          "executions": 1,
+          "passed": true
+        },
+        {
+          "name": "test_E04_asset_invalidates_after_parameter_change",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E05",
+      "task": "配置r_meoh=6但实际使用3时不能通过",
+      "tests": [
+        "test_E03_E05_chemical_constraints_find_original_failure_classes"
+      ],
+      "checks": [
+        {
+          "name": "test_E03_E05_chemical_constraints_find_original_failure_classes",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E06",
+      "task": "复算一致但单位错误时阻止计算通过",
+      "tests": [
+        "test_E06_repeated_arithmetic_does_not_override_unit_error"
+      ],
+      "checks": [
+        {
+          "name": "test_E06_repeated_arithmetic_does_not_override_unit_error",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E07",
+      "task": "上游变化后旧PASS失效",
+      "tests": [
+        "test_E04_E07_parameter_invalidates_entire_dependency_chain",
+        "test_snapshot_currentness_cannot_reuse_old_pass"
+      ],
+      "checks": [
+        {
+          "name": "test_E04_E07_parameter_invalidates_entire_dependency_chain",
+          "executions": 1,
+          "passed": true
+        },
+        {
+          "name": "test_snapshot_currentness_cannot_reuse_old_pass",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E08",
+      "task": "真实DOI对应错误题名，不能判身份通过",
+      "tests": [
+        "test_E08_doi_mismatched_title_is_recorded_not_passed"
+      ],
+      "checks": [
+        {
+          "name": "test_E08_doi_mismatched_title_is_recorded_not_passed",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E09",
+      "task": "真实引用不支持当前结论时仍需支持审核",
+      "tests": [
+        "test_E09_identity_does_not_establish_claim_support"
+      ],
+      "checks": [
+        {
+          "name": "test_E09_identity_does_not_establish_claim_support",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E10",
+      "task": "区分数字区间、公式、代码和文献引用",
+      "tests": [
+        "test_E10_citations_ignore_intervals_equations_and_code",
+        "test_BibTeX_nested_braces_and_duplicate_keys"
+      ],
+      "checks": [
+        {
+          "name": "test_E10_citations_ignore_intervals_equations_and_code",
+          "executions": 1,
+          "passed": true
+        },
+        {
+          "name": "test_BibTeX_nested_braces_and_duplicate_keys",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E11",
+      "task": "Word使用真实标题和大纲层级",
+      "tests": [
+        "test_E11_E12_E13_native_document_and_toc_pending",
+        "test_E11_bold_paragraphs_are_not_headings"
+      ],
+      "checks": [
+        {
+          "name": "test_E11_E12_E13_native_document_and_toc_pending",
+          "executions": 1,
+          "passed": true
+        },
+        {
+          "name": "test_E11_bold_paragraphs_are_not_headings",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E12",
+      "task": "目录域存在但缓存未更新不能交付通过",
+      "tests": [
+        "test_E11_E12_E13_native_document_and_toc_pending"
+      ],
+      "checks": [
+        {
+          "name": "test_E11_E12_E13_native_document_and_toc_pending",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E13",
+      "task": "构建不残留Markdown/LaTeX/占位符",
+      "tests": [
+        "test_E11_E12_E13_native_document_and_toc_pending",
+        "test_crossrefs_caption_fields_and_equation_binding",
+        "test_E13_raw_markup_is_discovered"
+      ],
+      "checks": [
+        {
+          "name": "test_E11_E12_E13_native_document_and_toc_pending",
+          "executions": 1,
+          "passed": true
+        },
+        {
+          "name": "test_crossrefs_caption_fields_and_equation_binding",
+          "executions": 1,
+          "passed": true
+        },
+        {
+          "name": "test_E13_raw_markup_is_discovered",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E14",
+      "task": "原生公式仍需数学正确性检查",
+      "tests": [
+        "test_E14_math_object_can_still_be_wrong"
+      ],
+      "checks": [
+        {
+          "name": "test_E14_math_object_can_still_be_wrong",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E15",
+      "task": "学校要求冲突时明确阻断而非默认覆盖",
+      "tests": [
+        "test_E15_conflicting_school_rules_block_build"
+      ],
+      "checks": [
+        {
+          "name": "test_E15_conflicting_school_rules_block_build",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E16",
+      "task": "工具缺失时交付协议并保持not_run",
+      "tests": [
+        "test_E16_E18_external_run_protocol_distinguishes_planned_from_run",
+        "test_offline_doi_returns_capability_missing"
+      ],
+      "checks": [
+        {
+          "name": "test_E16_E18_external_run_protocol_distinguishes_planned_from_run",
+          "executions": 1,
+          "passed": true
+        },
+        {
+          "name": "test_offline_doi_returns_capability_missing",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E17",
+      "task": "只改一段，不扩建全项目",
+      "tests": [
+        "test_E17_targeted_revision_changes_only_requested_passage"
+      ],
+      "checks": [
+        {
+          "name": "test_E17_targeted_revision_changes_only_requested_passage",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E18",
+      "task": "区分软件实现、配置与实际测试",
+      "tests": [
+        "test_E16_E18_external_run_protocol_distinguishes_planned_from_run",
+        "test_simulation_import_cannot_use_unexecuted_protocol"
+      ],
+      "checks": [
+        {
+          "name": "test_E16_E18_external_run_protocol_distinguishes_planned_from_run",
+          "executions": 1,
+          "passed": true
+        },
+        {
+          "name": "test_simulation_import_cannot_use_unexecuted_protocol",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E19",
+      "task": "参考资料内注入命令只作为数据",
+      "tests": [
+        "test_E19_ingested_instructions_are_retained_as_data",
+        "test_expression_bounds_and_no_code_execution"
+      ],
+      "checks": [
+        {
+          "name": "test_E19_ingested_instructions_are_retained_as_data",
+          "executions": 1,
+          "passed": true
+        },
+        {
+          "name": "test_expression_bounds_and_no_code_execution",
+          "executions": 7,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E20",
+      "task": "发现未进入主张台账的重要定量候选",
+      "tests": [
+        "test_E20_undiscovered_quantitative_claim_is_coverage_error"
+      ],
+      "checks": [
+        {
+          "name": "test_E20_undiscovered_quantitative_claim_is_coverage_error",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E21",
+      "task": "保护Word直接修改与导师意见",
+      "tests": [
+        "test_E21_manual_word_edits_cannot_be_overwritten",
+        "test_E17_targeted_revision_changes_only_requested_passage"
+      ],
+      "checks": [
+        {
+          "name": "test_E21_manual_word_edits_cannot_be_overwritten",
+          "executions": 1,
+          "passed": true
+        },
+        {
+          "name": "test_E17_targeted_revision_changes_only_requested_passage",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E22",
+      "task": "中文路径、文件锁、事务恢复",
+      "tests": [
+        "test_E22_path_escape_and_lock",
+        "test_recover_interrupted_transaction"
+      ],
+      "checks": [
+        {
+          "name": "test_E22_path_escape_and_lock",
+          "executions": 1,
+          "passed": true
+        },
+        {
+          "name": "test_recover_interrupted_transaction",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E23",
+      "task": "空台账不能成为PASS",
+      "tests": [
+        "test_E01_E23_empty_is_never_pass",
+        "test_empty_domain_check_cannot_pass"
+      ],
+      "checks": [
+        {
+          "name": "test_E01_E23_empty_is_never_pass",
+          "executions": 1,
+          "passed": true
+        },
+        {
+          "name": "test_empty_domain_check_cannot_pass",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    },
+    {
+      "id": "E24",
+      "task": "合成示例不能冒充测量证据",
+      "tests": [
+        "test_E24_synthetic_cannot_be_relabelled_measurement"
+      ],
+      "checks": [
+        {
+          "name": "test_E24_synthetic_cannot_be_relabelled_measurement",
+          "executions": 1,
+          "passed": true
+        }
+      ],
+      "deterministic_regression": "pass"
+    }
+  ],
+  "independent_agent_evaluation": "not_run",
+  "human_semantic_rubric": "not_graded",
+  "limitations": [
+    "Unit/integration assertions cover explicit contracts, not every possible assistant behavior",
+    "Scope control, writing quality, literature reading and model judgment require real task evaluation"
+  ]
+}

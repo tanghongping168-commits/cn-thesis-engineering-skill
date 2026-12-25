@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-11-29T08:57:21+08:00",
+  "status": "pass",
+  "checks": {
+    "schema_count": 12,
+    "skill_zip_files": 53,
+    "wheel_modules_match_current_source": true,
+    "source_zip_files": 74,
+    "original_thesis_files_unchanged": {
+      "checked_at": "2026-11-29T08:57:21+08:00",
+      "checked_files": 20,
+      "changed": [],
+      "status": "pass"
+    },
+    "clean_environment_empty_audit_exit": 1,
+    "clean_environment_cli_help": 0
+  },
+  "problems": [],
+  "release_sha256": {
+    "cn-thesis-engineering-skill-0.1.1.zip": "a8ed991963fd032377048e0245c4587e94ec35bf47817a5d43634da1dcb10d0a",
+    "cn_thesis_engineering-0.1.1-py3-none-any.whl": "f078ab7b0f84a11e177d1f1b0aac431ba52df9c9102a1decd9b8da4fc6d2b717",
+    "cn-thesis-engineering-source-0.1.1.zip": "03a67cb264067e646fc228116e7468e921f5d77778c0f4716a9f404ae8f481fe"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "0.1.1": {
+    "version": "0.1.1",
+    "checks": {
+      "outline_excluded": false,
+      "unrelated_raw_file_rejected": false,
+      "inline_right_equation_number": false,
+      "new_chapter_invalidates_build": false,
+      "changed_result_unit_detected": false,
+      "tiny_input_uncertainty_correct": false
+    },
+    "uncertainty_hz": 1.000001000001,
+    "analytical_uncertainty_hz": 1000000.0,
+    "scope": "isolated software fixtures, not measurements or a quality score",
+    "zip_sha256": "a8ed991963fd032377048e0245c4587e94ec35bf47817a5d43634da1dcb10d0a",
+    "verified_members": 52
+  },
+  "0.2.0": {
+    "version": "0.2.0",
+    "checks": {
+      "outline_excluded": true,
+      "unrelated_raw_file_rejected": true,
+      "inline_right_equation_number": true,
+      "new_chapter_invalidates_build": true,
+      "changed_result_unit_detected": true,
+      "tiny_input_uncertainty_correct": true
+    },
+    "uncertainty_hz": 1000000.000001,
+    "analytical_uncertainty_hz": 1000000.0,
+    "scope": "isolated software fixtures, not measurements or a quality score",
+    "zip_sha256": "3e95c9f53b98a2daa1e885eda577a568a40506f87f6622217888828914702eba",
+    "verified_members": 58,
+    "from_zip_reproduction": {
+      "headings": 12,
+      "outline_levels": 10,
+      "toc_fields": 1,
+      "ref_fields": 6,
+      "seq_fields": 6,
+      "math_nodes": 24,
+      "tables": 4,
+      "media": 2,
+      "raw_markers": [],
+      "comment_parts": [],
+      "tracked_changes": 0,
+      "external_relationships": [
+        "https://doi.org/10.6052/1000-0879-14-312"
+      ],
+      "active_field_types": [],
+      "macro_parts": [],
+      "toc_placeholder": true
+    }
+  }
+}

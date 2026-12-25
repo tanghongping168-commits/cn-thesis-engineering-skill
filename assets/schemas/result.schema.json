@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Thesis result",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "kind",
+    "id",
+    "title",
+    "created_at",
+    "updated_at",
+    "freshness",
+    "depends_on",
+    "dependency_signatures",
+    "files",
+    "origin_kind",
+    "raw_value",
+    "unit",
+    "display",
+    "formula_id",
+    "run_id",
+    "inputs",
+    "checks",
+    "support"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "kind": {
+      "const": "result"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^(SRC|ASM|FML|RUN|RES|CLM|FIG|TAB|GAP|REV|CHK)-[0-9]{4,}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "updated_at": {
+      "type": "string"
+    },
+    "freshness": {
+      "type": "string",
+      "enum": [
+        "current",
+        "stale"
+      ]
+    },
+    "depends_on": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "dependency_signatures": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "origin_kind": {
+      "type": "string",
+      "enum": [
+        "measurement",
+        "simulation",
+        "design_assumption",
+        "literature",
+        "derived_calculation",
+        "synthetic_example"
+      ]
+    },
+    "support": {
+      "type": "string",
+      "enum": [
+        "supported",
+        "conditional",
+        "partial",
+        "unsupported",
+        "contradicted"
+      ]
+    },
+    "metadata": {
+      "type": "object"
+    },
+    "raw_value": {
+      "type": "string"
+    },
+    "unit": {
+      "type": "string"
+    },
+    "display": {
+      "type": "object",
+      "required": [
+        "value",
+        "decimal_places",
+        "rounding"
+      ]
+    },
+    "formula_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "run_id": {
+      "type": "string"
+    },
+    "inputs": {
+      "type": "object"
+    },
+    "checks": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

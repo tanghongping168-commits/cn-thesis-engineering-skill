@@ -1,0 +1,31 @@
+schema_version: "1.0"
+profile_id: "generic-draft-unconfirmed"
+status: "unconfirmed"
+school: null
+college: null
+degree: "bachelor"
+academic_year: null
+requirements: {}
+conflicts: []
+template: null
+reference_doc: null
+citation_style: null
+format:
+  numbering: chapter
+  number_separator: "-"
+  equation_layout: right
+  chapter_new_page: true
+  first_line_chars: 2
+  cjk_font: "宋体"
+  latin_font: "Times New Roman"
+  body_size_pt: 12
+  heading_size_pt: 14
+  line_spacing: 1.5
+  margins_mm:
+    top: 25.4
+    bottom: 25.4
+    left: 25.4
+    right: 25.4
+notes:
+  - "以上仅为通用草稿参数；不代表任何学校规范。"
+  - "每项真实要求须记录 value/source/locator/checked_at/applies_to。"

@@ -1,0 +1,9 @@
+{
+  "expression": "mass/hours",
+  "inputs": {
+    "mass": {"value":"1000","unit":"kg","standard_uncertainty":"10"},
+    "hours": {"value":"8","unit":"hour","standard_uncertainty":"0.1"}
+  },
+  "output_unit": "kg/hour",
+  "basis": "合成接口示例；独立输入。实际使用须替换为有来源的标准不确定度与相关性依据。"
+}

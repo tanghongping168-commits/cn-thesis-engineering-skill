@@ -1,0 +1,378 @@
+[
+  {
+    "started_at": "2026-12-14T16:16:55+08:00",
+    "queries": [
+      "悬臂梁 挠度"
+    ],
+    "providers": [
+      "openalex-zh"
+    ],
+    "limit": 3,
+    "scope": "ranked_candidates",
+    "bibliographic_identity": "not_verified",
+    "content_support": "not_checked",
+    "requests": [
+      {
+        "id": 1,
+        "provider": "openalex-zh",
+        "endpoint": "https://api.openalex.org/works",
+        "queries": [
+          "悬臂梁 挠度"
+        ],
+        "status": "error",
+        "error": "TimeoutError: The read operation timed out"
+      }
+    ],
+    "concepts": [
+      "悬臂梁|cantilever",
+      "挠度|deflection"
+    ],
+    "seed": null,
+    "status": "fail",
+    "report_path": "sources/search-logs/search-5835beffdff947cea79d61b1b4f54af5.json",
+    "file_sha256": "38bea6baf3134403d03191f4db1a2637c7763574b6ae7f7dedbf064120adbd5d",
+    "ids": []
+  },
+  {
+    "started_at": "2026-12-14T16:17:14+08:00",
+    "queries": [
+      "deflection of cantilever beams under transverse point load"
+    ],
+    "providers": [
+      "openalex",
+      "crossref",
+      "semantic"
+    ],
+    "limit": 3,
+    "scope": "ranked_candidates",
+    "bibliographic_identity": "not_verified",
+    "content_support": "not_checked",
+    "requests": [
+      {
+        "id": 1,
+        "provider": "openalex",
+        "endpoint": "https://api.openalex.org/works",
+        "queries": [
+          "deflection of cantilever beams under transverse point load"
+        ],
+        "status": "ok",
+        "reported_total": 18790,
+        "retrieved": 3,
+        "truncated": true,
+        "response_sha256": "f831d0ab4888f60eaaf88f79f6246aa732dfa9a4c229a940b675c5bce0fe3fff"
+      },
+      {
+        "id": 2,
+        "provider": "crossref",
+        "endpoint": "https://api.crossref.org/works",
+        "queries": [
+          "deflection of cantilever beams under transverse point load"
+        ],
+        "status": "ok",
+        "reported_total": 2359676,
+        "retrieved": 3,
+        "truncated": true,
+        "response_sha256": "abecab0bd24705b7e91a7b99e47e4a129c9ae34aab04212498284610c6f9cbc5"
+      },
+      {
+        "id": 3,
+        "provider": "semantic",
+        "endpoint": "https://api.openalex.org/works",
+        "queries": [
+          "deflection of cantilever beams under transverse point load"
+        ],
+        "status": "error",
+        "error": "TimeoutError: The read operation timed out"
+      }
+    ],
+    "concepts": [
+      "悬臂梁|cantilever",
+      "挠度|deflection"
+    ],
+    "seed": null,
+    "status": "partial",
+    "report_path": "sources/search-logs/search-6625cfc4c96043368bf269a65b57dfe2.json",
+    "file_sha256": "ba066e75d90a0ba9a515b4aba3a3dd47bb4180a8296a8c5c3c10872e0fb070b9",
+    "ids": [
+      "doi:10.1088/2631-8695/ac1847",
+      "doi:10.1088/1757-899x/822/1/012039",
+      "doi:10.1155/2023/2138819",
+      "doi:10.1090/qam/10879",
+      "doi:10.1007/s00158-008-0291-y",
+      "doi:10.21236/ad0030356"
+    ]
+  },
+  {
+    "started_at": "2026-12-14T16:17:51+08:00",
+    "queries": [
+      "scientific literature"
+    ],
+    "providers": [
+      "references",
+      "citations"
+    ],
+    "limit": 3,
+    "scope": "ranked_candidates",
+    "bibliographic_identity": "not_verified",
+    "content_support": "not_checked",
+    "requests": [
+      {
+        "id": 1,
+        "provider": "references",
+        "endpoint": "https://api.openalex.org/works",
+        "queries": [
+          "scientific literature"
+        ],
+        "status": "error",
+        "error": "TimeoutError: The read operation timed out"
+      },
+      {
+        "id": 2,
+        "provider": "citations",
+        "endpoint": "https://api.openalex.org/works",
+        "queries": [
+          "scientific literature"
+        ],
+        "status": "error",
+        "error": "TimeoutError: The read operation timed out"
+      }
+    ],
+    "concepts": [
+      "悬臂梁|cantilever",
+      "挠度|deflection"
+    ],
+    "seed": "W2741809807",
+    "status": "fail",
+    "report_path": "sources/search-logs/search-799f019b2a15410fb01ed936de45256c.json",
+    "file_sha256": "cd2790acb7b71c103e12160fd1e81730688e4b327424e28f66faff3d61a71b1c",
+    "ids": []
+  },
+  {
+    "started_at": "2026-12-18T18:25:51+08:00",
+    "queries": [
+      "悬臂梁"
+    ],
+    "providers": [
+      "openalex-zh"
+    ],
+    "limit": 2,
+    "scope": "ranked_candidates",
+    "bibliographic_identity": "not_verified",
+    "content_support": "not_checked",
+    "requests": [
+      {
+        "id": 1,
+        "provider": "openalex-zh",
+        "endpoint": "https://api.openalex.org/works",
+        "queries": [
+          "悬臂梁"
+        ],
+        "status": "ok",
+        "reported_total": 1310,
+        "retrieved": 2,
+        "truncated": true,
+        "response_sha256": "aa376a36794d9b7c58e3214b80b4dcdb7ac92722408b4f371c13c91d74991d02"
+      }
+    ],
+    "concepts": [
+      "悬臂梁|cantilever",
+      "挠度|deflection"
+    ],
+    "seed": null,
+    "status": "completed",
+    "report_path": "sources/search-logs/search-c9ac1298497d4a5db488861ec85b3376.json",
+    "file_sha256": "e76363439cef8ddb0451af0cb79dd04e79b2faceeddd558851cbb29a598bfe73",
+    "ids": [
+      "openalex:https://openalex.org/W609031196",
+      "openalex:https://openalex.org/W289803183"
+    ]
+  },
+  {
+    "started_at": "2026-12-18T18:25:54+08:00",
+    "queries": [
+      "deflection of cantilever beams under transverse point load"
+    ],
+    "providers": [
+      "semantic"
+    ],
+    "limit": 2,
+    "scope": "ranked_candidates",
+    "bibliographic_identity": "not_verified",
+    "content_support": "not_checked",
+    "requests": [
+      {
+        "id": 1,
+        "provider": "semantic",
+        "endpoint": "https://api.openalex.org/works",
+        "queries": [
+          "deflection of cantilever beams under transverse point load"
+        ],
+        "status": "ok",
+        "reported_total": 50,
+        "retrieved": 2,
+        "truncated": true,
+        "response_sha256": "f9b62cbf589d2cdb2c0eb6b79f04ce396c3b4aeadb6b852b342cb32bf2f907f1"
+      }
+    ],
+    "concepts": [
+      "悬臂梁|cantilever",
+      "挠度|deflection"
+    ],
+    "seed": null,
+    "status": "completed",
+    "report_path": "sources/search-logs/search-f532da85d6944f17b6c0bce1343bef68.json",
+    "file_sha256": "9b2d8d246b7eca0606db01a983a2235559c29645660e5ffe31671e7b31605ff7",
+    "ids": [
+      "doi:10.1090/qam/10879",
+      "doi:10.1090/qam/56438"
+    ]
+  },
+  {
+    "started_at": "2026-12-18T18:25:57+08:00",
+    "queries": [
+      "scientific literature"
+    ],
+    "providers": [
+      "references",
+      "citations"
+    ],
+    "limit": 2,
+    "scope": "ranked_candidates",
+    "bibliographic_identity": "not_verified",
+    "content_support": "not_checked",
+    "requests": [
+      {
+        "id": 1,
+        "provider": "references",
+        "endpoint": "https://api.openalex.org/works",
+        "queries": [
+          "scientific literature"
+        ],
+        "status": "ok",
+        "reported_total": 39,
+        "retrieved": 2,
+        "truncated": true,
+        "response_sha256": "c4d08a1e39dafde3bc4e13e8a40631721e904054ca935421f2023ebca33a79de"
+      },
+      {
+        "id": 2,
+        "provider": "citations",
+        "endpoint": "https://api.openalex.org/works",
+        "queries": [
+          "scientific literature"
+        ],
+        "status": "ok",
+        "reported_total": 1733,
+        "retrieved": 2,
+        "truncated": true,
+        "response_sha256": "53009dc473e385f08a51185d2fae7588c36f443db0355872c77dc18151455274"
+      }
+    ],
+    "concepts": [
+      "悬臂梁|cantilever",
+      "挠度|deflection"
+    ],
+    "seed": "W2741809807",
+    "status": "completed",
+    "report_path": "sources/search-logs/search-8c2f1f52f6d0467886e1032bbc1c92c1.json",
+    "file_sha256": "aad01375fecb622c5a007c3f1a86780d4d57d42934d504a2029dad84e10232d6",
+    "ids": [
+      "doi:10.3390/publications9010012",
+      "doi:10.7554/elife.16800",
+      "doi:10.1007/s11192-015-1765-5",
+      "doi:10.1038/s41591-021-01506-3"
+    ]
+  },
+  {
+    "started_at": "2026-12-18T18:27:09+08:00",
+    "queries": [
+      "cantilever beam"
+    ],
+    "providers": [
+      "references",
+      "citations"
+    ],
+    "limit": 3,
+    "scope": "ranked_candidates",
+    "bibliographic_identity": "not_verified",
+    "content_support": "not_checked",
+    "requests": [
+      {
+        "id": 1,
+        "provider": "references",
+        "endpoint": "https://api.openalex.org/works",
+        "queries": [
+          "cantilever beam"
+        ],
+        "status": "ok",
+        "reported_total": 0,
+        "retrieved": 0,
+        "truncated": false,
+        "response_sha256": "9c5e6ae70dfe3aec1e9a1b056049ec3ee02ce1de471f3206a40476a530afc862"
+      },
+      {
+        "id": 2,
+        "provider": "citations",
+        "endpoint": "https://api.openalex.org/works",
+        "queries": [
+          "cantilever beam"
+        ],
+        "status": "ok",
+        "reported_total": 126,
+        "retrieved": 3,
+        "truncated": true,
+        "response_sha256": "fbd6330bd85e52f4b7dc97432da706b3c2bfaec2e38022e785c426f223ea71bf"
+      }
+    ],
+    "concepts": [],
+    "seed": "W2566314672",
+    "status": "completed",
+    "report_path": "sources/search-logs/search-b0fa16cf5bf443529d35ec268c0652bd.json",
+    "file_sha256": "54f713e352d5593521696b7be3cbc2b04382e26b417d8fb9d344cd30c96e2af3",
+    "ids": [
+      "doi:10.1090/qam/56438",
+      "doi:10.1002/nme.1620170113",
+      "doi:10.1016/j.apmt.2022.101714"
+    ]
+  },
+  {
+    "started_at": "2026-12-18T18:32:20+08:00",
+    "queries": [
+      "悬臂梁"
+    ],
+    "providers": [
+      "local"
+    ],
+    "limit": 5,
+    "scope": "ranked_candidates",
+    "bibliographic_identity": "not_verified",
+    "content_support": "not_checked",
+    "requests": [
+      {
+        "id": 1,
+        "provider": "local",
+        "endpoint": "local",
+        "queries": [
+          "悬臂梁"
+        ],
+        "scanned": 1,
+        "status": "ok",
+        "reported_total": 1,
+        "retrieved": 1,
+        "truncated": false,
+        "response_sha256": "da00e10cc939ffa431686f3def644270047100277a91e5c37f3bdbf086d5944f"
+      }
+    ],
+    "concepts": [
+      "梁|beam",
+      "变形|deflection"
+    ],
+    "seed": null,
+    "status": "completed",
+    "report_path": "sources/search-logs/search-dbe4013266134161b79a052cb8cd250f.json",
+    "file_sha256": "95667f054597b7020704945e587d912e9c1cfd4fda992f4199f04c1886b08b94",
+    "ids": [
+      "doi:10.6052/1000-0879-14-312"
+    ]
+  }
+]

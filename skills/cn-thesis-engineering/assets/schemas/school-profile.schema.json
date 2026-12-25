@@ -1,0 +1,127 @@
+{
+  "type": "object",
+  "required": [
+    "schema_version",
+    "profile_id",
+    "status",
+    "requirements",
+    "conflicts"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "profile_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "unconfirmed",
+        "confirmed"
+      ]
+    },
+    "requirements": {
+      "type": "object"
+    },
+    "conflicts": {
+      "type": "array"
+    },
+    "template": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reference_doc": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "citation_style": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "format": {
+      "type": "object",
+      "not": {
+        "required": [
+          "line_spacing",
+          "line_spacing_pt"
+        ]
+      },
+      "properties": {
+        "cjk_font": {
+          "type": "string"
+        },
+        "latin_font": {
+          "type": "string"
+        },
+        "numbering": {
+          "type": "string",
+          "enum": [
+            "chapter",
+            "continuous"
+          ]
+        },
+        "number_separator": {
+          "type": "string",
+          "enum": [
+            "-",
+            "."
+          ]
+        },
+        "equation_layout": {
+          "type": "string",
+          "enum": [
+            "right",
+            "caption"
+          ]
+        },
+        "header_text": {
+          "type": "string"
+        },
+        "chapter_new_page": {
+          "type": "boolean"
+        },
+        "first_line_chars": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 8
+        },
+        "body_size_pt": {
+          "type": "number",
+          "minimum": 5,
+          "maximum": 72
+        },
+        "heading_size_pt": {
+          "type": "number",
+          "minimum": 5,
+          "maximum": 72
+        },
+        "line_spacing": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 5
+        },
+        "line_spacing_pt": {
+          "type": "number",
+          "minimum": 5,
+          "maximum": 100
+        },
+        "margins_mm": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 80
+          }
+        }
+      }
+    }
+  }
+}

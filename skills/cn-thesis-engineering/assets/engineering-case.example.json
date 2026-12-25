@@ -1,0 +1,10 @@
+{
+  "fixture_notice": "仅演示接口；不是实际工程设计或实验数据",
+  "heat_exchangers": [{"id":"HX-1","hot_mass_kg_s":1,"hot_cp_kj_kg_k":2,"hot_in_c":100,"hot_out_c":60,"cold_mass_kg_s":1,"cold_cp_kj_kg_k":2,"cold_in_c":20,"cold_out_c":60}],
+  "equipment": [{"id":"P-1","unit_capacity":60,"operating_units":2,"required_capacity":100,"standby_units":1,"installed_units":3}],
+  "reactors": [{"id":"R-1","working_volume_m3":10,"operating_units":1,"complete_stream_m3_h":5,"required_residence_h":1.5}],
+  "heaters": [{"id":"H-1","mass_kg_s":1,"cp_kj_kg_k":2,"actual_inlet_c":40,"outlet_c":60,"reported_kw":40}],
+  "parameters": [{"name":"r_meoh","configured":6,"used":6}],
+  "reaction_model": {"claims_high_ffa":false},
+  "product_meets_standard": false
+}

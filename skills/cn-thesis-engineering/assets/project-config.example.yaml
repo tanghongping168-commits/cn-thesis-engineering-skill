@@ -1,0 +1,22 @@
+schema_version: "1.0"
+project_id: "my-engineering-thesis"
+title: "填写实际论文题目"
+degree: "bachelor"
+thesis_type: "engineering-design"
+language: "zh-CN"
+timezone: "Asia/Shanghai"
+source_of_truth: "manuscript"
+school_profile: "requirements/school-profile.yaml"
+deliverables: ["markdown", "docx", "pdf"]
+workflow:
+  mode: "full-project"
+  review_level: "standard"
+tools:
+  network: "auto"
+  remote_compute: "disabled"
+  simulation: "detect"
+paths:
+  manuscript: "manuscript/chapters"
+  raw_data: "data/raw"
+  results: "evidence/results.jsonl"
+frontmatter: {}

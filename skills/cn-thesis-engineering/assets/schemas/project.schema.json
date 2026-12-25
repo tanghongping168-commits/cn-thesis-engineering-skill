@@ -1,0 +1,51 @@
+{
+  "type": "object",
+  "required": [
+    "schema_version",
+    "project_id",
+    "title",
+    "degree",
+    "thesis_type",
+    "paths"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "degree": {
+      "type": "string",
+      "enum": [
+        "bachelor",
+        "master",
+        "doctor"
+      ]
+    },
+    "thesis_type": {
+      "type": "string",
+      "enum": [
+        "engineering-design",
+        "experimental",
+        "simulation",
+        "software"
+      ]
+    },
+    "source_of_truth": {
+      "type": "string",
+      "enum": [
+        "manuscript",
+        "word"
+      ]
+    },
+    "paths": {
+      "type": "object"
+    }
+  }
+}

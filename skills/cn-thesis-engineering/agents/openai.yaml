@@ -1,0 +1,6 @@
+interface:
+  display_name: "工科毕业论文写作"
+  short_description: "面向国内工科本科，贯通证据、计算、中文写作与学校 Word 交付"
+  default_prompt: "使用 $cn-thesis-engineering，按任务书和本届校规推进工科毕业论文。核验中英文原文，复算关键参数，写清方案取舍、误差和结论边界，交付可编辑图表与公式、Word、逐页检查过的 PDF 和待补证据。缺失数据不得编造。"
+policy:
+  allow_implicit_invocation: true

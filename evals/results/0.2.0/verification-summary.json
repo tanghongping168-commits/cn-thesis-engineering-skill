@@ -1,0 +1,223 @@
+{
+  "checked_at": "2026-12-18T18:47:40+08:00",
+  "versions": {
+    "0.1.1": {
+      "version": "0.1.1",
+      "checks": {
+        "outline_excluded": false,
+        "unrelated_raw_file_rejected": false,
+        "inline_right_equation_number": false,
+        "new_chapter_invalidates_build": false,
+        "changed_result_unit_detected": false,
+        "tiny_input_uncertainty_correct": false
+      },
+      "uncertainty_hz": 1.000001000001,
+      "analytical_uncertainty_hz": 1000000.0,
+      "scope": "isolated software fixtures, not measurements or a quality score",
+      "zip_sha256": "a8ed991963fd032377048e0245c4587e94ec35bf47817a5d43634da1dcb10d0a",
+      "verified_members": 52
+    },
+    "0.2.0": {
+      "version": "0.2.0",
+      "checks": {
+        "outline_excluded": true,
+        "unrelated_raw_file_rejected": true,
+        "inline_right_equation_number": true,
+        "new_chapter_invalidates_build": true,
+        "changed_result_unit_detected": true,
+        "tiny_input_uncertainty_correct": true
+      },
+      "uncertainty_hz": 1000000.000001,
+      "analytical_uncertainty_hz": 1000000.0,
+      "scope": "isolated software fixtures, not measurements or a quality score",
+      "zip_sha256": "3e95c9f53b98a2daa1e885eda577a568a40506f87f6622217888828914702eba",
+      "verified_members": 58,
+      "from_zip_reproduction": {
+        "headings": 12,
+        "outline_levels": 10,
+        "toc_fields": 1,
+        "ref_fields": 6,
+        "seq_fields": 6,
+        "math_nodes": 24,
+        "tables": 4,
+        "media": 2,
+        "raw_markers": [],
+        "comment_parts": [],
+        "tracked_changes": 0,
+        "external_relationships": [
+          "https://doi.org/10.6052/1000-0879-14-312"
+        ],
+        "active_field_types": [],
+        "macro_parts": [],
+        "toc_placeholder": true
+      }
+    }
+  },
+  "release": "pass",
+  "regression": {
+    "0.1.1": {
+      "tests": "88",
+      "errors": "0",
+      "skipped": "0",
+      "failures": "0",
+      "time": "18.180",
+      "timestamp": "2026-12-14T15:59:19.833407+08:00"
+    },
+    "0.2.0": {
+      "tests": "107",
+      "errors": "0",
+      "skipped": "0",
+      "failures": "0",
+      "time": "22.821",
+      "timestamp": "2026-12-18T18:43:53.468318+08:00"
+    }
+  },
+  "end_to_end": {
+    "beam": {
+      "render": {
+        "version": "16.0",
+        "fields_updated": true,
+        "pages": 8,
+        "toc_count": 1,
+        "status": "pass",
+        "engine": "Microsoft Word COM"
+      },
+      "structure": {
+        "headings": 12,
+        "outline_levels": 10,
+        "toc_fields": 1,
+        "ref_fields": 6,
+        "seq_fields": 6,
+        "math_nodes": 24,
+        "tables": 4,
+        "media": 2,
+        "raw_markers": [],
+        "comment_parts": [],
+        "tracked_changes": 0,
+        "external_relationships": [
+          "https://doi.org/10.6052/1000-0879-14-312"
+        ],
+        "active_field_types": [],
+        "macro_parts": [],
+        "toc_placeholder": false
+      },
+      "hashes": {
+        "output/thesis.docx": "d8d76d32d4b132dd9c2decfa350cc9922e16e5caebf0e8da4897f2a5315d2b04",
+        "output/thesis.pdf": "33686d7e1be31ef93e61245b4062dcad5a81ca4a109a8a0b30e5a0f77f29dcba"
+      },
+      "page_review": "pass",
+      "engine": "PDFium",
+      "submission_ready": false,
+      "pending_codes": [
+        "argument-plan-pending",
+        "claim-support-unreviewed",
+        "empty-school-requirements",
+        "model-applicability-unreviewed",
+        "school-profile-unconfirmed",
+        "source-identity-unverified",
+        "unfinished-asset",
+        "unregistered-quantitative-candidate",
+        "writing-review-pending"
+      ]
+    },
+    "chemistry": {
+      "render": {
+        "version": "16.0",
+        "fields_updated": true,
+        "pages": 3,
+        "toc_count": 1,
+        "status": "pass",
+        "engine": "Microsoft Word COM"
+      },
+      "structure": {
+        "headings": 2,
+        "outline_levels": 10,
+        "toc_fields": 1,
+        "ref_fields": 1,
+        "seq_fields": 1,
+        "math_nodes": 9,
+        "tables": 1,
+        "media": 0,
+        "raw_markers": [],
+        "comment_parts": [],
+        "tracked_changes": 0,
+        "external_relationships": [],
+        "active_field_types": [],
+        "macro_parts": [],
+        "toc_placeholder": false
+      },
+      "hashes": {
+        "output/thesis.docx": "06cedca44730a104087b2d37d6795d939a61df552b54614f0fb46add2aa666fd",
+        "output/thesis.pdf": "c94bf599eada31b2292a6ff5f863c77ee3d5c65d1add43c71d482b625f294ac7"
+      },
+      "page_review": "pass",
+      "engine": "PDFium",
+      "submission_ready": false,
+      "pending_codes": [
+        "argument-plan-pending",
+        "citation-format-unconfirmed",
+        "empty-bibliography",
+        "empty-core-claims",
+        "empty-school-requirements",
+        "empty-sources",
+        "model-applicability-unreviewed",
+        "school-profile-unconfirmed",
+        "unregistered-quantitative-candidate",
+        "writing-review-pending"
+      ]
+    }
+  },
+  "scenarios_passed": 24,
+  "scope": "教学假设下的算例、软件回归与排版检查。未进行设备实测、作者盲评或指定校规验收。",
+  "search": {
+    "requests": 13,
+    "successful": 9,
+    "receipts": "search-receipts.json"
+  },
+  "installation": {
+    "checked_at": "2026-12-18T18:46:34+08:00",
+    "package_version": "0.2.0",
+    "status": "pass",
+    "old_files": 52,
+    "verified_installed_files": 58,
+    "updated_or_new": 35,
+    "cli_help": [
+      "recalculate",
+      "sensitivity",
+      "literature-search",
+      "fetch-pdf",
+      "citation-check",
+      "template-inspect"
+    ],
+    "doctor": {
+      "yaml": true,
+      "jsonschema": true,
+      "docx": true,
+      "docxcompose": true,
+      "pypandoc": true,
+      "pypdf": true,
+      "pypdfium2": true,
+      "PIL": true,
+      "bibtexparser": true,
+      "markdown_it": true,
+      "sympy": true,
+      "pint": true,
+      "matplotlib": true,
+      "numpy": true,
+      "scipy": true
+    },
+    "status_counts": {
+      "asset": 3,
+      "assumption": 9,
+      "claim": 1,
+      "formula": 5,
+      "result": 5,
+      "review": 1,
+      "run": 5,
+      "source": 2
+    },
+    "offline_literature": "doi:10.6052/1000-0879-14-312",
+    "verified_backup_sha256": "6911d8dd381f8c43f48f71c002e615d7945e4437b7046cada9b558e1d1de8b28",
+    "skill_zip_sha256": "3e95c9f53b98a2daa1e885eda577a568a40506f87f6622217888828914702eba"
+  }
+}

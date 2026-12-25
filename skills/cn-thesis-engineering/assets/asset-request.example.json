@@ -1,0 +1,11 @@
+{
+  "title":"系统架构示意图",
+  "asset_type":"schematic",
+  "origin_kind":"design_assumption",
+  "purpose":"说明实际设计的模块与信息流",
+  "required_content":["已确认模块","箭头含义","接口和边界"],
+  "source_requirements":["系统设计与代码实现清单"],
+  "acceptance":["与实际模块一致","不包含未经实现的功能","文字清晰且源文件可编辑"],
+  "ai_image_allowed":true,
+  "depends_on":[]
+}
